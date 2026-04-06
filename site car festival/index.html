@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Festival PAP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="site-logo">
+        <img src="./assets/LOGO.png" alt="Logo">
+    </div>
+
+    <section class="zoom-section">
+        <div class="sticky-container">
+            <img src="./assets/Site Car Festival (1).png" id="carroZoom">
+            <h1 class="titulo-sobreposto">Bem-Vindo ao Car Festival</h1>
+        </div>
+    </section>
+
+    <section class="espaco-scroll-horizontal">
+        <div class="sticky-wrapper">
+            <h2 class="titulo-seccao">A Nossa Equipa</h2>
+            <div class="fotos-track" id="track">
+                <div class="card" onclick="abrirPerfil('Joana Silva', 'CEO', 'Bio aqui...', 'joana@email.com')">
+                    <div class="foto-wrapper">
+                        <div class="moldura-vermelha"></div>
+                        <img src="./assets/Ceo.png" alt="Joana Silva">
+                    </div>
+                    <div class="info-pessoa">
+                        <h3>Joana Silva</h3>
+                        <p>CEO</p>
+                    </div>
+                </div>
+
+                <div class="card" onclick="abrirPerfil('Carlos Pereira', 'COO', 'Bio aqui...', 'carlos@email.com')">
+                    <div class="foto-wrapper">
+                        <div class="moldura-vermelha"></div>
+                        <img src="./assets/diretor-de-operaçoes.png" alt="Carlos Pereira">
+                    </div>
+                    <div class="info-pessoa">
+                        <h3>Carlos Pereira</h3>
+                        <p>COO</p>
+                    </div>
+                </div>
+                <div class="card" onclick="abrirPerfil('Ana Costa', 'CTO', 'Bio aqui...', 'ana@email.com')">
+                    <div class="foto-wrapper">
+                        <div class="moldura-vermelha"></div>
+                        <img src="./assets/diretora-de-tecnologias.png" alt="Ana Costa">
+                    </div>
+                    <div class="info-pessoa">
+                        <h3>Ana Costa</h3>
+                        <p>CTO</p>
+                    </div>
+            </div>
+            <div class="card" onclick="abrirPerfil('Ada Wong ', 'CFO', 'Bio aqui...', 'ada@email.com')">
+                    <div class="foto-wrapper">
+                        <div class="moldura-vermelha"></div>
+                        <img src="./assets/diretor-financeiro.png" alt="Ada Wong">
+                    </div>
+                    <div class="info-pessoa">
+                        <h3>Ada Wong</h3>
+                        <p>CFO</p>
+                    </div>
+            </div> 
+            <div class="card" onclick="abrirPerfil('Joao Pereira', 'CMO', 'Bio aqui...', 'carlos@email.com')">
+                    <div class="foto-wrapper">
+                        <div class="moldura-vermelha"></div>
+                        <img src="./assets/diretor-de-markting.png" alt="Joao Pereira">
+                    </div>
+                    <div class="info-pessoa">
+                        <h3>Joao Pereira</h3>
+                        <p>CMO</p>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <div id="modalPerfil" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar" onclick="fecharPerfil()">&times;</span>
+            <h2 id="modalNome"></h2>
+            <p id="modalTexto"></p>
+        </div>
+    </div>
+
+    <section class="seccao-voluntariado">
+        <div class="container-voluntariado">
+            <div class="bloco-info">
+                <h1>Voluntariado</h1>
+            </div>
+            <div class="bloco-formulario">
+                <form id="formVoluntario">
+                    <div class="campo">
+                        <label>Nome</label>
+                        <input type="text" placeholder="Teu nome completo">
+                    </div>
+                    <div class="campo">
+                        <label>Email</label>
+                        <input type="email" placeholder="Teu email">
+                    </div>
+                    <div class="campo">
+                        <label>Numero de telefone</label>
+                        <input type="tel" placeholder="Teu telefone">
+                    </div>
+                    <div class="campo">
+                        <label>Data de Nascimento</label>
+                        <input type="date" placeholder="Data de nascimento">
+                    </div>
+                    <div class="campo">
+                        <label>Cidade/Distrito</label>
+                        <input type="text" placeholder="Cidade ou distrito">
+                    </div>
+                    <div class="botoes">
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpar</button>
+                    </div>
+                </form>
+            </div>  
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
